@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy Valentine 💙</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #0f172a, #1e3a8a);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Floating Hearts */
+.heart {
+  position: fixed;
+  bottom: -40px;
+  font-size: 20px;
+  animation: floatUp 7s linear infinite;
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-110vh); opacity: 0; }
+}
+
+/* Tap Screen */
+#start {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(180deg, #0f172a, #1e3a8a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+  cursor: pointer;
+}
+
+#start h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.5; }
+  50% { opacity: 1; }
+  100% { opacity: 0.5; }
+}
+
+/* Sections */
+.section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  padding: 40px;
+  border-radius: 25px;
+  max-width: 650px;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.8;
+  font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- TAP TO OPEN -->
+<div id="start" onclick="openSite()">
+  <h1>💙 click me 💙</h1>
+</div>
+
+<!-- PAGE 1 -->
+<div class="section">
+  <div class="card">
+    <h2>HAPPY VALENTINE MY LOVE 💕</h2>
+    <p>
+    Happy Valentine’s Day, my love.<br><br>
+    MUHEHHEHEHE<br><br>
+    Out of everyone in this world,<br>
+    I get to love you.<br>
+    And that feels like the biggest blessing ever.<br><br>
+    You make my world softer just by being in it.
+    </p>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="section">
+  <div class="card">
+    <p>
+    Even with miles between us,<br>
+    you still feel so close to my heart.<br><br>
+    Your voice has this calm to it<br>
+    that makes everything feel okay.<br><br>
+    When you talk to me,<br>
+    it’s like the rest of the world fades away<br>
+    and it’s just us.<br><br>
+    You don’t even try,<br>
+    and yet you make me feel so safe.
+    </p>
+  </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="section">
+  <div class="card">
+    <p>
+    I love your smile so much.<br><br>
+    The way it lights up your whole face<br>
+    and makes me want to stare at you forever.<br><br>
+    I love your eyes<br>
+    so warm, so expressive,<br>
+    like they hold a little universe inside them.<br><br>
+    I love your nose<br>
+    because it’s yours.<br><br>
+    Every little curve,<br>
+    every soft angle of your face<br>
+    is something I’d trace gently<br>
+    with my fingertips if I could.<br><br>
+    And your lips…<br>
+    those soft pink lips.<br>
+    Sometimes I imagine gently kissing them<br>
+    and never wanting to pull away.
+    </p>
+  </div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="section">
+  <div class="card">
+    <p>
+    I love the way you laugh.<br>
+    The way your voice changes when you’re happy.<br><br>
+    I think about what it would feel like<br>
+    to hold your face gently in my hands<br>
+    and just look at you<br>
+    like you’re the most beautiful thing in front of me.<br><br>
+    You are surreal darlo, how can someone be so gorgeous?<br>
+    Is there any humanly possible way to be this handsome?<br><br>
+    I will worship you everyday.
+    </p>
+  </div>
+</div>
+
+<!-- PAGE 5 -->
+<div class="section">
+  <div class="card">
+    <h2>The Way You Love Me</h2>
+    <p>
+    I love how you adore me.<br><br>
+    The way you call me pretty<br>
+    even when I don’t see it myself.<br><br>
+    The way you say “babe”<br>
+    so naturally, like I already belong to you.<br><br>
+    Your voice does something to me.<br>
+    It makes my heart beat just a little faster.<br><br>
+    You make me feel wanted.<br>
+    You make me feel chosen.<br><br>
+    And I love you sooo sooooo muchhhh mwahhh 💙
+    </p>
+  </div>
+</div>
+
+<!-- PAGE 6 -->
+<div class="section">
+  <div class="card">
+    <p>
+    I thank God for you.<br><br>
+    I pray that nothing ever separates us.<br>
+    That distance only makes us stronger.<br>
+    That life keeps bringing us closer, not apart.<br><br>
+    I’m so grateful<br>
+    that I get to call you mine.<br><br>
+    And if I could choose anyone,<br>
+    in any lifetime,<br><br>
+    I would still choose you.<br><br>
+    Always you. 💙
+    </p>
+  </div>
+</div>
+
+<script>
+function openSite() {
+  document.getElementById("start").style.display = "none";
+}
+
+/* Floating sky blue hearts */
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "💙";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = Math.random() * 15 + 15 + "px";
+  heart.style.animationDuration = Math.random() * 3 + 5 + "s";
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 7000);
+}
+
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
